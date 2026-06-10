@@ -1,0 +1,32 @@
+Kế Hoạch Cắm Trại — ứng dụng giúp bạn tổ chức mọi chuyến cắm trại ngay trên điện thoại, hoàn toàn ngoại tuyến, không cần đăng nhập và không cần kết nối internet.
+
+🌲 QUẢN LÝ CHUYẾN ĐI
+• Tạo, sửa và xóa chuyến cắm trại dễ dàng
+• Ghi tên chuyến đi, địa điểm, ngày bắt đầu – kết thúc và ghi chú
+• Xem danh sách tất cả chuyến đi và chuyến sắp tới
+
+✅ DANH SÁCH ĐỒ DÙNG (CHECKLIST)
+• Hơn 14 danh mục sẵn có: lều, ngủ, nấu ăn, thực phẩm, quần áo, điện tử, sơ cứu...
+• Tự thêm danh mục riêng theo nhu cầu
+• Đánh dấu từng món đã đóng gói
+• Theo dõi tiến độ đóng gói theo phần trăm
+
+💰 THEO DÕI CHI PHÍ
+• Ghi lại từng khoản chi tiêu khi cắm trại
+• Phân loại: thực phẩm, nhiên liệu, thiết bị, phí cắm trại, di chuyển...
+• Tự tính tổng chi phí theo từng chuyến đi
+• Nhập số tiền theo định dạng Việt Nam (VD: 10.000)
+
+📊 TRANG CHỦ TỔNG QUAN
+• Tổng số chuyến đi
+• Chuyến đi sắp tới
+• Tiến độ đóng gói tổng thể
+• Tổng chi phí tất cả chuyến đi
+
+🔒 RIÊNG TƯ & NGOẠI TUYẾN
+• 100% hoạt động offline — không cần internet
+• Không yêu cầu đăng nhập hay tạo tài khoản
+• Không thu thập dữ liệu cá nhân
+• Mọi dữ liệu chỉ lưu trên thiết bị của bạn
+
+Kế Hoạch Cắm Trại phù hợp cho người yêu thích dã ngoại, trekking, picnic và mọi hoạt động ngoài trời. Tải ngay và bắt đầu lên kế hoạch chuyến đi tiếp theo của bạn!
